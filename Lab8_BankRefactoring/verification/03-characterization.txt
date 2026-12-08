@@ -1,0 +1,49 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< ua.edu.sumdu.lab8:bank-refactoring >-----------------
+[INFO] Building bank-refactoring 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ bank-refactoring ---
+[INFO] Deleting /workspace/scratch/c6a621b80016/Lab8_BankRefactoring/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ bank-refactoring ---
+[INFO] skip non existing resourceDirectory /workspace/scratch/c6a621b80016/Lab8_BankRefactoring/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ bank-refactoring ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 4 source files with javac [debug target 17] to target/classes
+[WARNING] system modules path not set in conjunction with -source 17
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ bank-refactoring ---
+[INFO] skip non existing resourceDirectory /workspace/scratch/c6a621b80016/Lab8_BankRefactoring/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ bank-refactoring ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 3 source files with javac [debug target 17] to target/test-classes
+[WARNING] system modules path not set in conjunction with -source 17
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ bank-refactoring ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running CustomerTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.093 s -- in CustomerTest
+[INFO] Running WithdrawalMatrixTest
+[INFO] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.190 s -- in WithdrawalMatrixTest
+[INFO] Running AccountTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in AccountTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 50, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.867 s
+[INFO] Finished at: 2026-12-08T08:02:41Z
+[INFO] ------------------------------------------------------------------------
